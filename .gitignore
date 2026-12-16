@@ -1,0 +1,41 @@
+# Python bytecode / caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual envs / packaging
+.venv/
+venv/
+build/
+dist/
+*.egg-info/
+
+# Test / lint caches
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# OS / editor cruft
+.DS_Store
+*.swp
+*~
+.vscode/
+.idea/
+
+# safecopy runtime noise (never commit: resume state, probes, logs, bundles)
+*.tmp-corrupt-check-*
+.health-probe-*
+.health-verify-*
+.health-probe
+.health-verify
+safe_copy-*.log
+*.log
+system-state-*/
+.safecopy-*
+.SHA256SUMS-*
+
+# Local machine notes (personal paths, scratch)
+wd.txt
+scratch/
