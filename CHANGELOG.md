@@ -4,6 +4,11 @@ Format: error -> fix (files). Newest first.
 
 ## Unreleased
 
+- README reformatted -> dense paragraphs split into headed subsections
+  (GUI layout/selectors/dashboard/controls/progress/health/activity,
+  resume/skip/conflicts, limits, preservation/state lists); exit codes as a
+  table; duplicate requirements/test paragraphs consolidated. No content or
+  behavior change. (`README.md`)
 - Push gate for contributors -> `tools/pre-push` (self-check, then full
   suite) plus `tools/install-hooks.sh`; README documents one-time install.
   (`.git/hooks/pre-push` itself is local-only and never pushed.)
