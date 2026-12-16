@@ -13,7 +13,7 @@ Stdlib only. Linux-first. CLI (`safe_copy.py`) + Tk GUI (`safe_copy_gui.py`).
 ## Get the code
 
 ```bash
-git clone <repo-url> safecopy
+git clone https://github.com/sicambria/safecopy.git
 cd safecopy
 python3 update_hashes.py --check  # expect all OK before use
 ```
