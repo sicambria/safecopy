@@ -42,6 +42,8 @@ TRACKED = [
     "CHANGELOG.md",
     ".gitignore",
     "LICENSE",
+    "tools/install-hooks.sh",
+    "tools/pre-push",
 ]
 
 CHUNK = 1024 * 1024

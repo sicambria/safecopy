@@ -1,0 +1,19 @@
+#!/bin/sh
+# Block pushes when the tree is unhealthy: self-integrity first, then tests.
+# Stdlib only; no network. Bypass only with `git push --no-verify` (never for release).
+set -u
+cd "$(git rev-parse --show-toplevel)" || exit 1
+
+echo "pre-push: update_hashes.py --check" >&2
+python3 update_hashes.py --check >&2 || {
+  echo "pre-push FAILED: self-check not OK; run python3 update_hashes.py" >&2
+  exit 1
+}
+
+echo "pre-push: test_safecopy.py" >&2
+python3 test_safecopy.py >&2 || {
+  echo "pre-push FAILED: test suite red; push blocked" >&2
+  exit 1
+}
+
+echo "pre-push: OK" >&2

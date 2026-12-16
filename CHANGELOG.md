@@ -4,6 +4,11 @@ Format: error -> fix (files). Newest first.
 
 ## Unreleased
 
+- Push gate for contributors -> `tools/pre-push` (self-check, then full
+  suite) plus `tools/install-hooks.sh`; README documents one-time install.
+  (`.git/hooks/pre-push` itself is local-only and never pushed.)
+  (`tools/pre-push`, `tools/install-hooks.sh`, `README.md`,
+  `update_hashes.py`)
 - Public publish prep -> standalone repo layout; `.gitignore` covers
   bytecode, venvs, test caches, editor cruft, logs, and local notes;
   removed personal `wd.txt` mount-path note; added `LICENSE` (GPL-3.0) and

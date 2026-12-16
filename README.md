@@ -313,6 +313,11 @@ sha256sum -c SHA256SUMS           # independent cross-check
 ## Regression tests
 
 `python3 test_safecopy.py` runs copy, resume, corruption, policy and restore tests.
+Git never pushes hooks, so each clone installs the push gate once:
+
+```bash
+sh tools/install-hooks.sh  # pre-push: --check must pass, then full suite
+```
 For GUI changes, run the full suite with real Tk windows under Xvfb:
 
 ```bash
