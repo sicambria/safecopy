@@ -4,6 +4,8 @@ Format: error -> fix (files). Newest first.
 
 ## Unreleased
 
+- Published publicly at `https://github.com/sicambria/safecopy` (public repo,
+  `main` tracks `origin/main`). README clone URL points at it.
 - README reformatted -> dense paragraphs split into headed subsections
   (GUI layout/selectors/dashboard/controls/progress/health/activity,
   resume/skip/conflicts, limits, preservation/state lists); exit codes as a

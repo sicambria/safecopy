@@ -488,4 +488,4 @@ Copy state:
 
 ## License
 
-GPL-3.0-only, see `LICENSE`.
+GPL-3.0, see `LICENSE`.
